@@ -1,0 +1,159 @@
+/* Responsive design */
+
+/* Large screens (desktops) */
+@media (min-width: 1200px) {
+  .app {
+    max-width: 1200px;
+  }
+  
+  .analysis-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 1199px) and (min-width: 768px) {
+  .app {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+  
+  .capture-section {
+    flex-direction: column;
+  }
+  
+  .video-container {
+    max-width: 500px;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 767px) {
+  .app {
+    padding: 0 12px;
+  }
+  
+  .header-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .main-nav {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+  
+  .nav-link {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  
+  .nav-label {
+    display: none;
+  }
+  
+  .video-container {
+    width: 100%;
+  }
+  
+  .capture-controls {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .analysis-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .sidebar {
+    margin-top: 20px;
+  }
+  
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+  .app {
+    padding: 0 8px;
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+  
+  h2 {
+    font-size: 20px;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+  
+  .defect-card,
+  .remedy-card {
+    padding: 12px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .app {
+    background: #1a1a1a;
+    color: #ffffff;
+  }
+  
+  .defect-card,
+  .remedy-card {
+    background: #2d2d2d;
+    color: #ffffff;
+  }
+  
+  .btn-secondary {
+    background: #2d2d2d;
+    color: #ffffff;
+    border-color: #4361ee;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    background: #2d2d2d;
+    color: #ffffff;
+    border-color: #555;
+  }
+}
+
+/* Print styles */
+@media print {
+  .app-header,
+  .app-footer,
+  .sidebar,
+  button {
+    display: none !important;
+  }
+  
+  .main-analysis {
+    width: 100% !important;
+  }
+  
+  body {
+    font-size: 12pt;
+    color: black !important;
+    background: white !important;
+  }
+  
+  a {
+    color: black !important;
+    text-decoration: none !important;
+  }
+}
